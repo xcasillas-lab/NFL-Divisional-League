@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T17:35:17-06:00",
+  "lastUpdated": "2026-11-29T17:40:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -14,7 +14,7 @@
       "leftOwner": "Brian",
       "rightOwner": "Juan",
       "leftTotal": 54.84,
-      "rightTotal": 133.34
+      "rightTotal": 134.94
     },
     "3": {
       "leftOwner": "JetLiX",
@@ -25,7 +25,7 @@
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
-      "leftTotal": 43.06,
+      "leftTotal": 45.76,
       "rightTotal": 115.12
     }
   },
@@ -647,7 +647,7 @@
         "position": "TE",
         "name": "Chigoziem Okonkwo",
         "nflTeam": "WAS",
-        "points": 3.2,
+        "points": 4.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "initial-last",
@@ -657,8 +657,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 3.0,
-          "receivingYards": 17.0,
+          "receptions": 4.0,
+          "receivingYards": 28.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -1112,7 +1112,7 @@
         "position": "WR",
         "name": "Ladd McConkey",
         "nflTeam": "LAC",
-        "points": 2.1,
+        "points": 4.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1122,8 +1122,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 1.0,
-          "receivingYards": 16.0,
+          "receptions": 2.0,
+          "receivingYards": 38.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
