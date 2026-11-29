@@ -2,12 +2,12 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T17:40:19-06:00",
+  "lastUpdated": "2026-11-29T17:45:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
-      "leftTotal": 96.38,
+      "leftTotal": 100.94,
       "rightTotal": 45.1
     },
     "2": {
@@ -35,12 +35,12 @@
         "position": "QB",
         "name": "Sam Darnold",
         "nflTeam": "SEA",
-        "points": 15.28,
+        "points": 16.44,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 182.0,
+          "passingYards": 211.0,
           "passingTouchdowns": 2.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
@@ -98,7 +98,7 @@
         "position": "WR",
         "name": "Jaxon Smith-Njigba",
         "nflTeam": "SEA",
-        "points": 19.9,
+        "points": 23.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -108,8 +108,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 6.0,
-          "receivingYards": 109.0,
+          "receptions": 7.0,
+          "receivingYards": 138.0,
           "receivingTouchdowns": 1.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
