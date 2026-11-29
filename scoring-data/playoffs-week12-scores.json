@@ -2,13 +2,13 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T14:00:27-06:00",
+  "lastUpdated": "2026-11-29T14:05:16-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
       "leftTotal": 51.0,
-      "rightTotal": 29.3
+      "rightTotal": 29.6
     },
     "2": {
       "leftOwner": "Brian",
@@ -19,8 +19,8 @@
     "3": {
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
-      "leftTotal": 143.3,
-      "rightTotal": 39.94
+      "leftTotal": 144.3,
+      "rightTotal": 41.14
     },
     "4": {
       "leftOwner": "Dallas",
@@ -225,7 +225,7 @@
         "position": "RB",
         "name": "Bijan Robinson",
         "nflTeam": "ATL",
-        "points": 23.3,
+        "points": 23.6,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -233,7 +233,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 145.0,
+          "rushingYards": 148.0,
           "rushingTouchdowns": 1.0,
           "receptions": 1.0,
           "receivingYards": 23.0,
@@ -858,13 +858,13 @@
         "position": "DEF",
         "name": "Minnesota Vikings DEF",
         "nflTeam": "MIN",
-        "points": 9.0,
+        "points": 10.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 14,
           "pointsAllowedFantasy": 1.0,
-          "sacks": 0.0,
+          "sacks": 1.0,
           "interceptions": 1.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
@@ -1006,7 +1006,7 @@
         "position": "FLEX",
         "name": "Ollie Gordon",
         "nflTeam": "MIA",
-        "points": 7.6,
+        "points": 8.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1014,7 +1014,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 39.0,
+          "rushingYards": 51.0,
           "rushingTouchdowns": 0.0,
           "receptions": 3.0,
           "receivingYards": 22.0,
