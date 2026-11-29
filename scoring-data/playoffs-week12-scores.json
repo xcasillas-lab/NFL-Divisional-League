@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T12:55:18-06:00",
+  "lastUpdated": "2026-11-29T13:00:20-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -13,20 +13,20 @@
     "2": {
       "leftOwner": "Brian",
       "rightOwner": "Juan",
-      "leftTotal": 21.2,
+      "leftTotal": 20.9,
       "rightTotal": 126.84
     },
     "3": {
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
-      "leftTotal": 139.0,
+      "leftTotal": 141.2,
       "rightTotal": 35.94
     },
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
       "leftTotal": 40.96,
-      "rightTotal": 39.0
+      "rightTotal": 47.32
     }
   },
   "players": {
@@ -394,7 +394,7 @@
         "position": "RB",
         "name": "Derrick Henry",
         "nflTeam": "BAL",
-        "points": 2.0,
+        "points": 1.7,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -402,7 +402,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 20.0,
+          "rushingYards": 17.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
@@ -774,7 +774,7 @@
         "position": "WR",
         "name": "Justin Jefferson",
         "nflTeam": "MIN",
-        "points": 2.7,
+        "points": 4.9,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -784,8 +784,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 2.0,
-          "receivingYards": 17.0,
+          "receptions": 3.0,
+          "receivingYards": 34.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -1218,12 +1218,12 @@
         "position": "QB",
         "name": "Trevor Lawrence",
         "nflTeam": "JAX",
-        "points": 3.6,
+        "points": 4.72,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 90.0,
+          "passingYards": 118.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
@@ -1239,7 +1239,7 @@
         "position": "RB",
         "name": "Christopher Rodriguez",
         "nflTeam": "JAX",
-        "points": 12.9,
+        "points": 20.1,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "initial-last",
@@ -1247,8 +1247,8 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 9.0,
-          "rushingTouchdowns": 2.0,
+          "rushingYards": 21.0,
+          "rushingTouchdowns": 3.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
           "receivingTouchdowns": 0.0,
@@ -1369,7 +1369,7 @@
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
-          "pointsAllowed": 7,
+          "pointsAllowed": 10,
           "pointsAllowedFantasy": 4.0,
           "sacks": 0.0,
           "interceptions": 0.0,
