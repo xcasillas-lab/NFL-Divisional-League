@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T15:10:19-06:00",
+  "lastUpdated": "2026-11-29T15:15:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -20,13 +20,13 @@
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
       "leftTotal": 153.7,
-      "rightTotal": 59.94
+      "rightTotal": 64.54
     },
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
       "leftTotal": 40.96,
-      "rightTotal": 111.12
+      "rightTotal": 114.72
     }
   },
   "players": {
@@ -985,18 +985,18 @@
         "position": "TE",
         "name": "Hunter Henry",
         "nflTeam": "NE",
-        "points": 0.0,
+        "points": 1.0,
         "gameStatus": "live",
-        "foundInFeed": false,
-        "matchMethod": "not-found",
+        "foundInFeed": true,
+        "matchMethod": "exact",
         "raw": {
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 0.0,
-          "receivingYards": 0.0,
+          "receptions": 1.0,
+          "receivingYards": 5.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -1006,7 +1006,7 @@
         "position": "FLEX",
         "name": "Ollie Gordon",
         "nflTeam": "MIA",
-        "points": 11.2,
+        "points": 14.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1016,8 +1016,8 @@
           "interceptions": 0.0,
           "rushingYards": 65.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 4.0,
-          "receivingYards": 27.0,
+          "receptions": 7.0,
+          "receivingYards": 48.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -1281,7 +1281,7 @@
         "position": "WR",
         "name": "Nico Collins",
         "nflTeam": "HOU",
-        "points": 9.6,
+        "points": 13.2,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1291,8 +1291,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 5.0,
-          "receivingYards": 71.0,
+          "receptions": 6.0,
+          "receivingYards": 102.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
