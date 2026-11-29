@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T12:30:26-06:00",
+  "lastUpdated": "2026-11-29T12:35:18-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -14,19 +14,19 @@
       "leftOwner": "Brian",
       "rightOwner": "Juan",
       "leftTotal": 14.02,
-      "rightTotal": 118.74
+      "rightTotal": 124.84
     },
     "3": {
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
       "leftTotal": 144.1,
-      "rightTotal": 32.14
+      "rightTotal": 32.24
     },
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
       "leftTotal": 40.96,
-      "rightTotal": 27.3
+      "rightTotal": 30.9
     }
   },
   "players": {
@@ -626,7 +626,7 @@
         "position": "WR",
         "name": "Malik Nabers",
         "nflTeam": "NYG",
-        "points": 1.3,
+        "points": 7.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -636,8 +636,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 1.0,
-          "receivingYards": 8.0,
+          "receptions": 2.0,
+          "receivingYards": 64.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -1006,7 +1006,7 @@
         "position": "FLEX",
         "name": "Ollie Gordon",
         "nflTeam": "MIA",
-        "points": 3.2,
+        "points": 3.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1014,7 +1014,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 8.0,
+          "rushingYards": 9.0,
           "rushingTouchdowns": 0.0,
           "receptions": 2.0,
           "receivingYards": 14.0,
@@ -1281,18 +1281,18 @@
         "position": "WR",
         "name": "Nico Collins",
         "nflTeam": "HOU",
-        "points": 0.0,
+        "points": 2.3,
         "gameStatus": "live",
-        "foundInFeed": false,
-        "matchMethod": "not-found",
+        "foundInFeed": true,
+        "matchMethod": "exact",
         "raw": {
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 0.0,
-          "receivingYards": 0.0,
+          "receptions": 1.0,
+          "receivingYards": 18.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -1344,7 +1344,7 @@
         "position": "FLEX",
         "name": "David Montgomery",
         "nflTeam": "HOU",
-        "points": 0.3,
+        "points": 1.6,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1352,10 +1352,10 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 3.0,
+          "rushingYards": 9.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 0.0,
-          "receivingYards": 0.0,
+          "receptions": 1.0,
+          "receivingYards": 2.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
