@@ -2,12 +2,12 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T16:50:17-06:00",
+  "lastUpdated": "2026-11-29T16:55:23-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
-      "leftTotal": 93.7,
+      "leftTotal": 93.8,
       "rightTotal": 45.1
     },
     "2": {
@@ -56,7 +56,7 @@
         "position": "RB",
         "name": "Christian McCaffrey",
         "nflTeam": "SF",
-        "points": 5.9,
+        "points": 6.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -64,7 +64,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 33.0,
+          "rushingYards": 34.0,
           "rushingTouchdowns": 0.0,
           "receptions": 3.0,
           "receivingYards": 11.0,
