@@ -2,12 +2,12 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T16:00:24-06:00",
+  "lastUpdated": "2026-11-29T16:05:24-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
-      "leftTotal": 60.58,
+      "leftTotal": 64.86,
       "rightTotal": 45.1
     },
     "2": {
@@ -20,7 +20,7 @@
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
       "leftTotal": 153.7,
-      "rightTotal": 63.74
+      "rightTotal": 64.74
     },
     "4": {
       "leftOwner": "Dallas",
@@ -35,13 +35,13 @@
         "position": "QB",
         "name": "Sam Darnold",
         "nflTeam": "SEA",
-        "points": 1.88,
+        "points": 6.16,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 47.0,
-          "passingTouchdowns": 0.0,
+          "passingYards": 54.0,
+          "passingTouchdowns": 1.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
@@ -1027,13 +1027,13 @@
         "position": "DEF",
         "name": "New England Patriots DEF",
         "nflTeam": "NE",
-        "points": 7.0,
+        "points": 8.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 7,
           "pointsAllowedFantasy": 4.0,
-          "sacks": 1.0,
+          "sacks": 2.0,
           "interceptions": 1.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
