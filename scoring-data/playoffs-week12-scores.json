@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T15:05:24-06:00",
+  "lastUpdated": "2026-11-29T15:10:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -13,20 +13,20 @@
     "2": {
       "leftOwner": "Brian",
       "rightOwner": "Juan",
-      "leftTotal": 55.14,
+      "leftTotal": 54.84,
       "rightTotal": 130.14
     },
     "3": {
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
       "leftTotal": 153.7,
-      "rightTotal": 49.94
+      "rightTotal": 59.94
     },
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
       "leftTotal": 40.96,
-      "rightTotal": 111.22
+      "rightTotal": 111.12
     }
   },
   "players": {
@@ -394,7 +394,7 @@
         "position": "RB",
         "name": "Derrick Henry",
         "nflTeam": "BAL",
-        "points": 9.4,
+        "points": 9.1,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -402,7 +402,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 86.0,
+          "rushingYards": 83.0,
           "rushingTouchdowns": 0.0,
           "receptions": 1.0,
           "receivingYards": 3.0,
@@ -627,7 +627,7 @@
         "name": "Malik Nabers",
         "nflTeam": "NYG",
         "points": 9.7,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -690,7 +690,7 @@
         "name": "New York Giants DEF",
         "nflTeam": "NYG",
         "points": 7.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 30,
@@ -986,7 +986,7 @@
         "name": "Hunter Henry",
         "nflTeam": "NE",
         "points": 0.0,
-        "gameStatus": "pre-game",
+        "gameStatus": "live",
         "foundInFeed": false,
         "matchMethod": "not-found",
         "raw": {
@@ -1027,12 +1027,12 @@
         "position": "DEF",
         "name": "New England Patriots DEF",
         "nflTeam": "NE",
-        "points": 0.0,
-        "gameStatus": "pre-game",
+        "points": 10.0,
+        "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 0,
-          "pointsAllowedFantasy": 0.0,
+          "pointsAllowedFantasy": 10.0,
           "sacks": 0.0,
           "interceptions": 0.0,
           "fumbleRecoveries": 0.0,
@@ -1041,7 +1041,7 @@
           "defensiveTD": 0.0,
           "returnTD": 0.0
         },
-        "note": "Game has not started; D/ST score remains 0.00."
+        "note": "Full D/ST test: points allowed, sacks, INT, fumble recoveries, safeties, blocked kicks, defensive TDs, return TDs."
       }
     ],
     "Dallas": [
@@ -1113,9 +1113,9 @@
         "name": "Ladd McConkey",
         "nflTeam": "LAC",
         "points": 0.0,
-        "gameStatus": "pre-game",
-        "foundInFeed": false,
-        "matchMethod": "not-found",
+        "gameStatus": "live",
+        "foundInFeed": true,
+        "matchMethod": "exact",
         "raw": {
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
@@ -1218,15 +1218,15 @@
         "position": "QB",
         "name": "Trevor Lawrence",
         "nflTeam": "JAX",
-        "points": 16.52,
-        "gameStatus": "live",
+        "points": 16.42,
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
           "passingYards": 258.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 2.0,
+          "rushingYards": 1.0,
           "rushingTouchdowns": 1.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
@@ -1240,7 +1240,7 @@
         "name": "Christopher Rodriguez",
         "nflTeam": "JAX",
         "points": 21.8,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "initial-last",
         "raw": {
@@ -1261,7 +1261,7 @@
         "name": "Jonathan Taylor",
         "nflTeam": "IND",
         "points": 31.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -1303,7 +1303,7 @@
         "name": "Carnell Tate",
         "nflTeam": "TEN",
         "points": 18.1,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -1324,7 +1324,7 @@
         "name": "Brenton Strange",
         "nflTeam": "JAX",
         "points": 8.3,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
