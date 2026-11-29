@@ -2,13 +2,13 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T14:45:22-06:00",
+  "lastUpdated": "2026-11-29T14:50:27-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
       "leftTotal": 51.0,
-      "rightTotal": 37.4
+      "rightTotal": 38.7
     },
     "2": {
       "leftOwner": "Brian",
@@ -19,14 +19,14 @@
     "3": {
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
-      "leftTotal": 151.7,
+      "leftTotal": 153.7,
       "rightTotal": 44.84
     },
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
       "leftTotal": 40.96,
-      "rightTotal": 109.78
+      "rightTotal": 111.18
     }
   },
   "players": {
@@ -309,7 +309,7 @@
         "position": "TE",
         "name": "Kyle Pitts",
         "nflTeam": "ATL",
-        "points": 2.1,
+        "points": 3.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -319,8 +319,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 2.0,
-          "receivingYards": 11.0,
+          "receptions": 3.0,
+          "receivingYards": 19.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -858,14 +858,14 @@
         "position": "DEF",
         "name": "Minnesota Vikings DEF",
         "nflTeam": "MIN",
-        "points": 14.0,
+        "points": 16.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 14,
           "pointsAllowedFantasy": 1.0,
           "sacks": 3.0,
-          "interceptions": 2.0,
+          "interceptions": 3.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
           "blockedKicks": 0.0,
@@ -1218,12 +1218,12 @@
         "position": "QB",
         "name": "Trevor Lawrence",
         "nflTeam": "JAX",
-        "points": 15.28,
+        "points": 16.48,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 227.0,
+          "passingYards": 257.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 2.0,
@@ -1239,7 +1239,7 @@
         "position": "RB",
         "name": "Christopher Rodriguez",
         "nflTeam": "JAX",
-        "points": 21.6,
+        "points": 21.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "initial-last",
@@ -1247,7 +1247,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 36.0,
+          "rushingYards": 38.0,
           "rushingTouchdowns": 3.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
