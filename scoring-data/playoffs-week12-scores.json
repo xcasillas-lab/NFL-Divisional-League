@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T13:15:20-06:00",
+  "lastUpdated": "2026-11-29T13:20:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -13,20 +13,20 @@
     "2": {
       "leftOwner": "Brian",
       "rightOwner": "Juan",
-      "leftTotal": 22.1,
-      "rightTotal": 126.84
+      "leftTotal": 22.3,
+      "rightTotal": 123.84
     },
     "3": {
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
-      "leftTotal": 143.3,
+      "leftTotal": 143.5,
       "rightTotal": 37.74
     },
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
       "leftTotal": 40.96,
-      "rightTotal": 59.22
+      "rightTotal": 75.68
     }
   },
   "players": {
@@ -394,7 +394,7 @@
         "position": "RB",
         "name": "Derrick Henry",
         "nflTeam": "BAL",
-        "points": 2.6,
+        "points": 2.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -402,7 +402,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 26.0,
+          "rushingYards": 28.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
@@ -689,12 +689,12 @@
         "position": "DEF",
         "name": "New York Giants DEF",
         "nflTeam": "NYG",
-        "points": 6.0,
+        "points": 3.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
-          "pointsAllowed": 13,
-          "pointsAllowedFantasy": 4.0,
+          "pointsAllowed": 20,
+          "pointsAllowedFantasy": 1.0,
           "sacks": 0.0,
           "interceptions": 1.0,
           "fumbleRecoveries": 0.0,
@@ -774,7 +774,7 @@
         "position": "WR",
         "name": "Justin Jefferson",
         "nflTeam": "MIN",
-        "points": 7.0,
+        "points": 7.2,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -784,8 +784,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 4.0,
-          "receivingYards": 50.0,
+          "receptions": 5.0,
+          "receivingYards": 47.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -1218,12 +1218,12 @@
         "position": "QB",
         "name": "Trevor Lawrence",
         "nflTeam": "JAX",
-        "points": 5.32,
+        "points": 6.68,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 133.0,
+          "passingYards": 167.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
@@ -1260,7 +1260,7 @@
         "position": "RB",
         "name": "Jonathan Taylor",
         "nflTeam": "IND",
-        "points": 12.5,
+        "points": 24.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1268,8 +1268,8 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 47.0,
-          "rushingTouchdowns": 1.0,
+          "rushingYards": 105.0,
+          "rushingTouchdowns": 2.0,
           "receptions": 1.0,
           "receivingYards": 13.0,
           "receivingTouchdowns": 0.0,
@@ -1323,7 +1323,7 @@
         "position": "TE",
         "name": "Brenton Strange",
         "nflTeam": "JAX",
-        "points": 4.1,
+        "points": 7.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1333,8 +1333,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 3.0,
-          "receivingYards": 26.0,
+          "receptions": 4.0,
+          "receivingYards": 54.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
