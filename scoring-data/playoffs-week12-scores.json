@@ -2,25 +2,25 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T14:55:17-06:00",
+  "lastUpdated": "2026-11-29T15:00:21-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
       "leftTotal": 51.0,
-      "rightTotal": 38.7
+      "rightTotal": 45.1
     },
     "2": {
       "leftOwner": "Brian",
       "rightOwner": "Juan",
-      "leftTotal": 52.64,
+      "leftTotal": 55.24,
       "rightTotal": 130.14
     },
     "3": {
       "leftOwner": "JetLiX",
       "rightOwner": "Joshua",
       "leftTotal": 153.7,
-      "rightTotal": 47.74
+      "rightTotal": 48.94
     },
     "4": {
       "leftOwner": "Dallas",
@@ -226,7 +226,7 @@
         "name": "Bijan Robinson",
         "nflTeam": "ATL",
         "points": 25.3,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -267,7 +267,7 @@
         "position": "WR",
         "name": "Chris Olave",
         "nflTeam": "NO",
-        "points": 10.0,
+        "points": 16.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -277,8 +277,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 5.0,
-          "receivingYards": 75.0,
+          "receptions": 7.0,
+          "receivingYards": 129.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -310,7 +310,7 @@
         "name": "Kyle Pitts",
         "nflTeam": "ATL",
         "points": 3.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -394,7 +394,7 @@
         "position": "RB",
         "name": "Derrick Henry",
         "nflTeam": "BAL",
-        "points": 8.7,
+        "points": 9.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -402,7 +402,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 79.0,
+          "rushingYards": 86.0,
           "rushingTouchdowns": 0.0,
           "receptions": 1.0,
           "receivingYards": 3.0,
@@ -499,7 +499,7 @@
         "position": "FLEX",
         "name": "Zay Flowers",
         "nflTeam": "BAL",
-        "points": 17.6,
+        "points": 19.5,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -509,8 +509,8 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 4.0,
-          "receivingYards": 96.0,
+          "receptions": 5.0,
+          "receivingYards": 110.0,
           "receivingTouchdowns": 1.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -775,7 +775,7 @@
         "name": "Justin Jefferson",
         "nflTeam": "MIN",
         "points": 11.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -859,7 +859,7 @@
         "name": "Minnesota Vikings DEF",
         "nflTeam": "MIN",
         "points": 16.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 14,
@@ -922,7 +922,7 @@
         "position": "RB",
         "name": "Breece Hall",
         "nflTeam": "NYJ",
-        "points": 1.1,
+        "points": 2.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -930,7 +930,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 11.0,
+          "rushingYards": 23.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
