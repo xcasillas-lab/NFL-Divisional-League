@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T15:20:21-06:00",
+  "lastUpdated": "2026-11-29T15:25:26-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -395,7 +395,7 @@
         "name": "Derrick Henry",
         "nflTeam": "BAL",
         "points": 9.1,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -500,7 +500,7 @@
         "name": "Zay Flowers",
         "nflTeam": "BAL",
         "points": 19.5,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -923,7 +923,7 @@
         "name": "Breece Hall",
         "nflTeam": "NYJ",
         "points": 2.3,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -965,7 +965,7 @@
         "name": "Garrett Wilson",
         "nflTeam": "NYJ",
         "points": 9.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -1007,7 +1007,7 @@
         "name": "Ollie Gordon",
         "nflTeam": "MIA",
         "points": 14.8,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -1282,7 +1282,7 @@
         "name": "Nico Collins",
         "nflTeam": "HOU",
         "points": 13.2,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -1345,7 +1345,7 @@
         "name": "David Montgomery",
         "nflTeam": "HOU",
         "points": 5.9,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -1366,7 +1366,7 @@
         "name": "Houston Texans DEF",
         "nflTeam": "HOU",
         "points": 0.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 23,
