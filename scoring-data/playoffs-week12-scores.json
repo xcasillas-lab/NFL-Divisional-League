@@ -2,12 +2,12 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T18:10:24-06:00",
+  "lastUpdated": "2026-11-29T18:15:30-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
-      "leftTotal": 115.14,
+      "leftTotal": 126.74,
       "rightTotal": 45.1
     },
     "2": {
@@ -56,7 +56,7 @@
         "position": "RB",
         "name": "Christian McCaffrey",
         "nflTeam": "SF",
-        "points": 15.1,
+        "points": 16.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -64,10 +64,10 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 51.0,
+          "rushingYards": 52.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 4.0,
-          "receivingYards": 20.0,
+          "receptions": 5.0,
+          "receivingYards": 26.0,
           "receivingTouchdowns": 1.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
@@ -140,7 +140,7 @@
         "position": "TE",
         "name": "Trey McBride",
         "nflTeam": "ARI",
-        "points": 5.3,
+        "points": 15.7,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -150,9 +150,9 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 4.0,
-          "receivingYards": 33.0,
-          "receivingTouchdowns": 0.0,
+          "receptions": 6.0,
+          "receivingYards": 67.0,
+          "receivingTouchdowns": 1.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
         }
@@ -986,7 +986,7 @@
         "name": "Hunter Henry",
         "nflTeam": "NE",
         "points": 6.3,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -1028,7 +1028,7 @@
         "name": "New England Patriots DEF",
         "nflTeam": "NE",
         "points": 8.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 10,
@@ -1113,7 +1113,7 @@
         "name": "Ladd McConkey",
         "nflTeam": "LAC",
         "points": 4.8,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
