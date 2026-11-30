@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T22:05:23-06:00",
+  "lastUpdated": "2026-11-29T22:10:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -25,7 +25,7 @@
     "4": {
       "leftOwner": "Dallas",
       "rightOwner": "Kendall",
-      "leftTotal": 59.16,
+      "leftTotal": 58.86,
       "rightTotal": 115.12
     }
   },
@@ -1091,7 +1091,7 @@
         "position": "RB",
         "name": "Ashton Jeanty",
         "nflTeam": "LV",
-        "points": 12.6,
+        "points": 12.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -1099,7 +1099,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 45.0,
+          "rushingYards": 42.0,
           "rushingTouchdowns": 0.0,
           "receptions": 3.0,
           "receivingYards": 66.0,
