@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T21:55:18-06:00",
+  "lastUpdated": "2026-11-29T22:00:26-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -13,7 +13,7 @@
     "2": {
       "leftOwner": "Brian",
       "rightOwner": "Juan",
-      "leftTotal": 67.74,
+      "leftTotal": 66.74,
       "rightTotal": 134.94
     },
     "3": {
@@ -520,13 +520,13 @@
         "position": "DEF",
         "name": "Cleveland Browns DEF",
         "nflTeam": "CLE",
-        "points": 8.0,
+        "points": 7.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
-          "pointsAllowed": 13,
-          "pointsAllowedFantasy": 4.0,
-          "sacks": 4.0,
+          "pointsAllowed": 16,
+          "pointsAllowedFantasy": 1.0,
+          "sacks": 6.0,
           "interceptions": 0.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
