@@ -2,12 +2,12 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T18:30:22-06:00",
+  "lastUpdated": "2026-11-29T18:35:18-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
-      "leftTotal": 127.04,
+      "leftTotal": 128.54,
       "rightTotal": 45.1
     },
     "2": {
@@ -35,15 +35,15 @@
         "position": "QB",
         "name": "Sam Darnold",
         "nflTeam": "SEA",
-        "points": 15.54,
+        "points": 17.04,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
           "passingYards": 211.0,
           "passingTouchdowns": 2.0,
-          "interceptions": 1.0,
-          "rushingYards": 1.0,
+          "interceptions": 2.0,
+          "rushingYards": 26.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
