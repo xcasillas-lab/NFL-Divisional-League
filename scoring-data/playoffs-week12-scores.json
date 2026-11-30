@@ -1,8 +1,8 @@
 {
   "week": 12,
   "round": "quarterfinals",
-  "status": "live",
-  "lastUpdated": "2026-11-29T18:35:18-06:00",
+  "status": "pre-game",
+  "lastUpdated": "2026-11-29T18:40:21-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -36,7 +36,7 @@
         "name": "Sam Darnold",
         "nflTeam": "SEA",
         "points": 17.04,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -57,7 +57,7 @@
         "name": "Christian McCaffrey",
         "nflTeam": "SF",
         "points": 16.6,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -99,7 +99,7 @@
         "name": "Jaxon Smith-Njigba",
         "nflTeam": "SEA",
         "points": 23.3,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -120,7 +120,7 @@
         "name": "Mike Evans",
         "nflTeam": "SF",
         "points": 4.9,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
