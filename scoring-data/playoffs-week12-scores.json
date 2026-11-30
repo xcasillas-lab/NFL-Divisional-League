@@ -2,7 +2,7 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-29T19:30:22-06:00",
+  "lastUpdated": "2026-11-29T19:35:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
@@ -13,7 +13,7 @@
     "2": {
       "leftOwner": "Brian",
       "rightOwner": "Juan",
-      "leftTotal": 65.84,
+      "leftTotal": 68.34,
       "rightTotal": 134.94
     },
     "3": {
@@ -478,18 +478,18 @@
         "position": "TE",
         "name": "Harold Fannin",
         "nflTeam": "CLE",
-        "points": 0.0,
+        "points": 2.5,
         "gameStatus": "live",
-        "foundInFeed": false,
-        "matchMethod": "not-found",
+        "foundInFeed": true,
+        "matchMethod": "exact",
         "raw": {
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 0.0,
-          "receivingYards": 0.0,
+          "receptions": 2.0,
+          "receivingYards": 15.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
           "twoPointConversions": 0.0
