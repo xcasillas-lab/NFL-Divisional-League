@@ -2,13 +2,13 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-30T19:35:21-06:00",
+  "lastUpdated": "2026-11-30T19:40:29-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
       "leftTotal": 128.54,
-      "rightTotal": 65.52
+      "rightTotal": 63.72
     },
     "2": {
       "leftOwner": "Brian",
@@ -204,12 +204,12 @@
         "position": "QB",
         "name": "Bryce Young",
         "nflTeam": "CAR",
-        "points": 2.32,
+        "points": 2.52,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 58.0,
+          "passingYards": 63.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
@@ -351,13 +351,13 @@
         "position": "DEF",
         "name": "Tampa Bay Buccaneers DEF",
         "nflTeam": "TB",
-        "points": 11.0,
+        "points": 9.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
-          "pointsAllowed": 0,
-          "pointsAllowedFantasy": 10.0,
-          "sacks": 1.0,
+          "pointsAllowed": 3,
+          "pointsAllowedFantasy": 7.0,
+          "sacks": 2.0,
           "interceptions": 0.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
