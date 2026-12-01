@@ -1553,7 +1553,7 @@ html, body{
 }
 
 
-/* Week 12 playoff ticker: confirmed final seed matchups */
+/* Week 15 playoff ticker: confirmed semifinal matchups */
 .tape-seed-placeholder{width:58px;height:58px;display:grid;place-items:center;border-radius:50%;border:2px solid #64748b;background:#0b1626;color:#fbbf24;font-size:1.35rem;font-weight:900}
 .home-tape-wrap .tape-division .tape-record{display:block;margin-top:3px;color:#fbbf24;font-size:.60rem}
 @media(max-width:640px){.tape-seed-placeholder{width:54px;height:54px}}
@@ -1604,10 +1604,10 @@ html, body{
 
 <div class="home-tape-wrap">
   <div class="home-tape-head">
-    <h3>🏆 PLAYOFFS — ROUND 1</h3>
-    <span>Week 12 • Quarterfinals • Week 11 Bye</span>
+    <h3>🏆 PLAYOFFS — SEMIFINALS</h3>
+    <span>Week 15 • Semifinals • Road to the Championship</span>
   </div>
-  <div class="home-tape-window" aria-label="DFFL Playoffs Round 1 quarterfinal matchups by seed">
+  <div class="home-tape-window" aria-label="DFFL Week 15 semifinal matchups by seed">
     <div class="home-tape-track" id="homeMatchupTickerTrack"></div>
   </div>
 </div>
@@ -1624,16 +1624,16 @@ html, body{
 <div class="home-panel">
 <h3>📣 Latest News</h3>
 <div class="news-item">
-  <b><span class="new-pill">NEW</span>🏆 The Big Two: Ben &amp; Brian Dominate the Regular Season</b>
-  <span>Ben’s #1 NFC West went a perfect 10-0, while Brian’s #2 AFC North finished 8-2. They were the ONLY two divisions to finish above .500. NFC West also ended the regular season as the #1 Power Rankings team, earning a flawless 1.00—the best possible rating. Two commanding seasons. Now the championship chase begins!</span>
+  <b><span class="new-pill">NEW</span>🏆 The No. 1 &amp; No. 2 Seeds Fall!</b>
+  <span>Two major upsets shook the playoffs: #8 NFCS eliminated undefeated #1 NFCW, 148.66–128.54, while #7 NFCE defeated #2 AFCN, 134.94–69.74. Both regular-season leaders are out!</span>
 </div>
 <div class="news-item">
-  <b>🔥 Playoffs Round 1 Is Set — Eight Teams, One Trophy</b>
-  <span>Week 11 is the league-wide bye. The Week 12 quarterfinals are #1 NFC West vs #8 NFC South, #2 AFC North vs #7 NFC East, #3 NFC North vs #6 AFC East, and #4 AFC West vs #5 AFC South. Check the Newsletter for playoff previews before kickoff!</span>
+  <b><span class="new-pill">NEW</span>🔥 The Final Four Are Set</b>
+  <span>Four owners remain in the race for the $300 championship prize. NFL Week 15 features #8 NFCS (Xavier) vs #5 AFCS (Kendall), and #7 NFCE (Juan) vs #3 NFCN (JetLiX). Two games, two tickets to the championship!</span>
 </div>
 <div class="news-item">
-  <b>💰 Regular-Season Prize Leaders Hold On</b>
-  <span>The final week did not change the payout leaders: JetLiX’s NFC North owns the highest weekly score (169.66), Ben’s NFC West owns the biggest win margin (+76.18), and Juan’s NFC East holds the closest win (+0.90). Check the Prize Payouts section below; the championship and playoff scoring awards are still up for grabs.</span>
+  <b><span class="new-pill">NEW</span>💥 Four Games, Four Decisive Wins</b>
+  <span>Three quarterfinals were decided by more than 55 points: NFCN +85.86, NFCE +65.20 and AFCS +56.26. Even NFCS's closest win was by 20.12. The average winning margin was 56.86 points. Three losers scored under 70; every winner topped 115. Nobody is safe!</span>
 </div>
 <button class="panel-link" onclick="window.location.href='newsletter.html'">View Newsletter →</button>
 </div>
@@ -2664,9 +2664,9 @@ document.addEventListener('keydown',function(e){
 
 
 <script>
-/* ===== DFFL PLAYOFF TICKER — WEEK 12 SCORES, 60-SECOND UPDATES ===== */
+/* ===== DFFL PLAYOFF TICKER — WEEK 15 SCORES, 60-SECOND UPDATES ===== */
 (function(){
-  const CURRENT_DFFL_WEEK = 12;
+  const CURRENT_DFFL_WEEK = 15;
   const SCORE_BASE = "https://dff-league.com/scoring-data/";
   const SCORE_URL = SCORE_BASE + "playoffs-week" + CURRENT_DFFL_WEEK + "-scores.json";
   const REFRESH_INTERVAL_MS = 60 * 1000;
@@ -2684,18 +2684,14 @@ document.addEventListener('keydown',function(e){
     "Xavier":"Bandwagon Elites"
   };
 
-  // Official final playoff seeds from the league bracket, ordered for the homepage ticker.
-  // #1 NFCW (Ben), #2 AFCN (Brian), #3 NFCN (JetLiX), #4 AFCW (Dallas),
-  // #5 AFCS (Kendall), #6 AFCE (Joshua), #7 NFCE (Juan), #8 NFCS (Xavier).
+  // Week 15 bracket: winners of QF 1/4 and QF 2/3, confirmed by final Week 12 scores.
   const playoffMatchups = [
-    {leftSeed:1,leftOwner:"Ben",rightSeed:8,rightOwner:"Xavier"},
-    {leftSeed:2,leftOwner:"Brian",rightSeed:7,rightOwner:"Juan"},
-    {leftSeed:3,leftOwner:"JetLiX",rightSeed:6,rightOwner:"Joshua"},
-    {leftSeed:4,leftOwner:"Dallas",rightSeed:5,rightOwner:"Kendall"}
+    {leftSeed:8,leftOwner:"Xavier",rightSeed:5,rightOwner:"Kendall"},
+    {leftSeed:7,leftOwner:"Juan",rightSeed:3,rightOwner:"JetLiX"}
   ];
   // Final 2026 DFFL regular-season records, keyed to each official playoff seed.
   const playoffSeedRecords = {1:"10-0",2:"8-2",3:"5-5",4:"5-5",5:"5-5",6:"3-7",7:"3-7",8:"1-9"};
-  const fallbackMatchups = playoffMatchups.map(m=>({ ...m, leftTotal:null, rightTotal:null, status:"pending" }));
+  const fallbackMatchups = playoffMatchups.map((m,i)=>({ ...m, matchupId:i+1, leftTotal:null, rightTotal:null, status:"pending" }));
 
   function score(v){
     const n=Number(v);
@@ -2720,7 +2716,7 @@ document.addEventListener('keydown',function(e){
     const leftImg=helmetMap[left] ? `<img alt="${left} helmet" src="${helmetMap[left]}">` : `<span class="tape-seed-placeholder" aria-label="Seed ${m.leftSeed} division pending">#${m.leftSeed}</span>`;
     const rightImg=helmetMap[right] ? `<img alt="${right} helmet" src="${helmetMap[right]}">` : `<span class="tape-seed-placeholder" aria-label="Seed ${m.rightSeed} division pending">#${m.rightSeed}</span>`;
     return `
-      <a class="home-tape-item" href="playoffs.html" aria-label="Playoff Round 1: seed ${m.leftSeed} (${playoffSeedRecords[m.leftSeed]}) versus seed ${m.rightSeed} (${playoffSeedRecords[m.rightSeed]})">
+      <a class="home-tape-item" href="https://dff-league.com/matchups.html#featured-matchup-${m.matchupId}" aria-label="Playoff Semifinals: seed ${m.leftSeed} (${playoffSeedRecords[m.leftSeed]}) versus seed ${m.rightSeed} (${playoffSeedRecords[m.rightSeed]})">
         ${leftImg}
         <div class="tape-side">
           <span class="tape-division">${left} <small class="tape-record">#${m.leftSeed} (${playoffSeedRecords[m.leftSeed]})</small></span>
@@ -2759,15 +2755,17 @@ document.addEventListener('keydown',function(e){
   }
 
   async function loadTicker(){
-    // This intentionally uses the verified quarterfinal pairs, not the old Week 10 schedule.
-    // All eight seeds are confirmed from the final DFFL playoff bracket.
+    // Match the weekly matchup page: explicit Week 15 score-file pairings take precedence.
     try{
       const r=await fetch(SCORE_URL+"?v="+Date.now(),{cache:"no-store"});
       if(!r.ok) throw new Error("score file unavailable");
       const data=await r.json();
-      const rows=fallbackMatchups.map(pair=>{
+      const explicit=Object.values(data.matchups||{}).filter(m=>m&&ownerDivision[m.leftOwner]&&ownerDivision[m.rightOwner]);
+      const seeds=Object.fromEntries([["Ben",1],["Brian",2],["JetLiX",3],["Dallas",4],["Kendall",5],["Joshua",6],["Juan",7],["Xavier",8]]);
+      const pairs=explicit.length===2?explicit.map((m,i)=>({leftOwner:m.leftOwner,rightOwner:m.rightOwner,leftSeed:seeds[m.leftOwner],rightSeed:seeds[m.rightOwner],matchupId:i+1,status:"pending",leftTotal:null,rightTotal:null})):fallbackMatchups;
+      const rows=pairs.map(pair=>{
         const live=findLiveMatchup(data,pair.leftOwner,pair.rightOwner);
-        return live ? {...pair,leftTotal:live.leftTotal,rightTotal:live.rightTotal,status:live.status||data.status} : pair;
+        return live ? {...pair,leftTotal:live.leftTotal,rightTotal:live.rightTotal,status:live.status||live.gameStatus||live.state||data.status} : pair;
       });
       renderTicker(rows,data.status);
     }catch(e){ console.warn("DFFL playoff ticker refresh unavailable:",e); }
