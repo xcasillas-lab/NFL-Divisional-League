@@ -2,13 +2,13 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-30T19:20:19-06:00",
+  "lastUpdated": "2026-11-30T19:25:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
       "leftTotal": 128.54,
-      "rightTotal": 56.86
+      "rightTotal": 56.76
     },
     "2": {
       "leftOwner": "Brian",
@@ -330,7 +330,7 @@
         "position": "FLEX",
         "name": "Bucky Irving",
         "nflTeam": "TB",
-        "points": 0.4,
+        "points": 0.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -338,7 +338,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 4.0,
+          "rushingYards": 3.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
