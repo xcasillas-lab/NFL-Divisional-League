@@ -465,6 +465,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
   }
 
   function renderSnapshot(week,snap){
+    renderRounds(week,snap);
     document.querySelectorAll('[data-history-seed]').forEach(card=>{
       const seed=Number(card.getAttribute('data-history-seed'));
       const d=snap[seed]; if(!d)return;
@@ -479,14 +480,58 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
       }
       if(name)name.textContent=d.division;
       if(rec)rec.textContent=d.owner+' • '+d.record;
+      const score=card.querySelector('.playoff-score');
+      const m=week>=12&&playoffResults[12]?Object.values(playoffResults[12].matchups).find(m=>m.leftOwner===d.owner||m.rightOwner===d.owner):null;
+      if(score)score.textContent=m?Number(m.leftOwner===d.owner?m.leftTotal:m.rightTotal).toFixed(2):'—';
     });
     if(note){
       note.innerHTML='<b>2026 Playoff Seeding — After Week '+week+':</b> Automatically calculated from final weekly score files using the same tiebreakers as the standings page. Final playoff seeds lock after Week 10.';
     }
+    if(week>=12&&note)note.textContent='2026 Playoffs — After Week '+week+': Seeds remain locked after Week 10. Advancing teams include playoff wins in their displayed records.';
     const foot=document.querySelector('.playoff-footnote');
     if(foot){
-      foot.innerHTML='<b>2026 format:</b> All eight divisions qualify. The bracket above reflects standings after Week '+week+'; final DFFL standings after Week 10 determine official seeds 1–8. Quarterfinals are Week 12, Weeks 13–14 are the playoff break, Semifinals are Week 15, and the DFFL Super Bowl is Week 16.';
+      foot.innerHTML='<b>2026 format:</b> All eight divisions qualify. The bracket above reflects standings after Week '+Math.min(week,10)+'; final DFFL standings after Week 10 determine official seeds 1–8. Quarterfinals are Week 12, Weeks 13–14 are the playoff break, Semifinals are Week 15, and the DFFL Super Bowl is Week 16.';
     }
+  }
+
+
+  const playoffResults={};
+  const confirmedQF={"status": "final", "matchups": {"1": {"leftOwner": "Ben", "rightOwner": "Xavier", "leftTotal": 128.54, "rightTotal": 148.66}, "2": {"leftOwner": "Brian", "rightOwner": "Juan", "leftTotal": 69.74, "rightTotal": 134.94}, "3": {"leftOwner": "JetLiX", "rightOwner": "Joshua", "leftTotal": 153.7, "rightTotal": 67.84}, "4": {"leftOwner": "Dallas", "rightOwner": "Kendall", "leftTotal": 58.86, "rightTotal": 115.12}}};
+  const lockedOwners=['Ben','Brian','JetLiX','Dallas','Kendall','Joshua','Juan','Xavier'];
+  const lockedRecords=['10-0','8-2','5-5','5-5','5-5','3-7','3-7','1-9'];
+  const lockedSnapshot=Object.fromEntries(lockedOwners.map((owner,i)=>[i+1,{seed:i+1,owner,division:OWNER_DIVISION[owner],record:lockedRecords[i]}]));
+  async function getPlayoff(week){
+    try { const r=await fetch(BASE_URL+'playoffs-week'+week+'-scores.json?v='+Date.now(),{cache:'no-store'}); if(r.ok){const d=await r.json(); if(isFinal(d)&&d.matchups)return d;} } catch(e){}
+    return week===12?confirmedQF:null;
+  }
+  function winner(a,b,data){
+    if(!a||!b||!data)return null;
+    const m=Object.values(data.matchups).find(m=>[m.leftOwner,m.rightOwner].includes(a.owner)&&[m.leftOwner,m.rightOwner].includes(b.owner));
+    if(!m||m.leftTotal==null||m.rightTotal==null)return null;
+    const l=Number(m.leftTotal),r=Number(m.rightTotal);
+    if(!Number.isFinite(l)||!Number.isFinite(r)||l===r)return null;
+    const w=(l>r?m.leftOwner:m.rightOwner)===a.owner?a:b;
+    const [wins,losses]=w.record.split('-').map(Number);
+    return {...w,record:(wins+1)+'-'+losses};
+  }
+  const nextCards=[...document.querySelectorAll('.placeholder-team')];
+  const originalCards=nextCards.map(c=>c.innerHTML);
+  function fillCard(i,d){
+    const c=nextCards[i]; if(!c)return;
+    c.innerHTML=originalCards[i]; c.classList.toggle('placeholder-team',!d);
+    if(!d)return;
+    c.querySelector('.playoff-seed').textContent=d.seed;
+    const img=document.createElement('img'); img.src=helmets[d.division]; img.alt=d.division+' division helmet';
+    c.children[1].replaceWith(img);
+    c.querySelector('b').textContent=d.division;
+    c.querySelector('.playoff-team-info span').textContent=d.owner+' • '+d.record;
+  }
+  function renderRounds(week,snap){
+    const q=week>=12?playoffResults[12]:null;
+    const a=winner(snap[1],snap[8],q), b=winner(snap[4],snap[5],q), c=winner(snap[2],snap[7],q), d=winner(snap[3],snap[6],q);
+    [a,b,c,d].forEach((v,i)=>fillCard(i,v));
+    const sf=week>=15?playoffResults[15]:null;
+    fillCard(4,winner(a,b,sf)); fillCard(5,winner(c,d,sf));
   }
 
   async function loadAutomaticPlayoffHistory(){
@@ -499,11 +544,17 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
       finalWeeks.push(week);
     }
 
-    if(!finalWeeks.length){
-      if(note)note.innerHTML='<b>2026 Playoff Seeding:</b> Waiting for the first final weekly score file.';
-      return;
-    }
 
+
+    snapshotsByWeek[10]=lockedSnapshot;
+    if(!finalWeeks.includes(10))finalWeeks.push(10);
+    if(finalWeeks.includes(10)){
+      for(const w of [12,15]){
+        const d=await getPlayoff(w);
+        if(!d || (w===15&&!playoffResults[12]))break;
+        playoffResults[w]=d; snapshotsByWeek[w]=snapshotsByWeek[10]; finalWeeks.push(w);
+      }
+    }
     if(select){
       select.innerHTML='';
       finalWeeks.forEach(week=>{
@@ -525,6 +576,8 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
     }
   }
 
+  playoffResults[12]=confirmedQF;
+  renderSnapshot(12,lockedSnapshot);
   loadAutomaticPlayoffHistory();
 })();
 </script>
