@@ -2,13 +2,13 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-30T21:00:24-06:00",
+  "lastUpdated": "2026-11-30T21:05:23-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
       "leftTotal": 128.54,
-      "rightTotal": 101.6
+      "rightTotal": 101.4
     },
     "2": {
       "leftOwner": "Brian",
@@ -246,7 +246,7 @@
         "position": "RB",
         "name": "Chuba Hubbard",
         "nflTeam": "CAR",
-        "points": 18.2,
+        "points": 18.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -254,7 +254,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 97.0,
+          "rushingYards": 95.0,
           "rushingTouchdowns": 1.0,
           "receptions": 2.0,
           "receivingYards": 15.0,
