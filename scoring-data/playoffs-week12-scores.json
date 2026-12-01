@@ -2,13 +2,13 @@
   "week": 12,
   "round": "quarterfinals",
   "status": "live",
-  "lastUpdated": "2026-11-30T20:45:25-06:00",
+  "lastUpdated": "2026-11-30T20:50:23-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Ben",
       "rightOwner": "Xavier",
       "leftTotal": 128.54,
-      "rightTotal": 88.66
+      "rightTotal": 88.7
     },
     "2": {
       "leftOwner": "Brian",
@@ -204,12 +204,12 @@
         "position": "QB",
         "name": "Bryce Young",
         "nflTeam": "CAR",
-        "points": 11.76,
+        "points": 11.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 194.0,
+          "passingYards": 195.0,
           "passingTouchdowns": 1.0,
           "interceptions": 0.0,
           "rushingYards": 0.0,
