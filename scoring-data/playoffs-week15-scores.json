@@ -1,8 +1,46 @@
 {
   "week": 15,
   "round": "semifinals",
-  "status": "pending",
-  "lastUpdated": null,
-  "matchups": {},
-  "players": {}
+  "status": "pre-game",
+  "lastUpdated": "2026-12-16T15:00:26-06:00",
+  "matchups": {
+    "1": {
+      "leftOwner": "Xavier",
+      "rightOwner": "Kendall",
+      "leftTotal": 0.0,
+      "rightTotal": 0.0
+    },
+    "2": {
+      "leftOwner": "Juan",
+      "rightOwner": "JetLiX",
+      "leftTotal": 0.0,
+      "rightTotal": 0.0
+    }
+  },
+  "players": {
+    "Xavier": [],
+    "Kendall": [],
+    "Juan": [],
+    "JetLiX": []
+  },
+  "source": {
+    "primary": "ESPN public NFL JSON",
+    "dates": [
+      "20261216",
+      "20261217",
+      "20261218",
+      "20261219",
+      "20261220",
+      "20261221"
+    ],
+    "stage": "2026-week15-production",
+    "owners": [
+      "Xavier",
+      "Kendall",
+      "Juan",
+      "JetLiX"
+    ],
+    "defenseIncluded": true,
+    "defenseNote": "D/ST includes points allowed, sacks, INT, fumble recoveries, safeties, blocked kicks, defensive TDs and kick/punt return TDs."
+  }
 }
