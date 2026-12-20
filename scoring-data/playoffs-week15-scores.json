@@ -2,13 +2,13 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T15:05:36-06:00",
+  "lastUpdated": "2026-12-20T15:10:45-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "Kendall",
-      "leftTotal": 137.2,
-      "rightTotal": 68.44
+      "leftTotal": 136.2,
+      "rightTotal": 69.64
     },
     "2": {
       "leftOwner": "Juan",
@@ -24,7 +24,7 @@
         "name": "Bryce Young",
         "nflTeam": "CAR",
         "points": 30.5,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -45,7 +45,7 @@
         "name": "Chuba Hubbard",
         "nflTeam": "CAR",
         "points": 24.5,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -150,7 +150,7 @@
         "name": "Tetairoa McMillan",
         "nflTeam": "CAR",
         "points": 31.6,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -170,12 +170,12 @@
         "position": "DEF",
         "name": "Tampa Bay Buccaneers DEF",
         "nflTeam": "TB",
-        "points": 8.0,
+        "points": 7.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
-          "pointsAllowed": 25,
-          "pointsAllowedFantasy": 0.0,
+          "pointsAllowed": 32,
+          "pointsAllowedFantasy": -1.0,
           "sacks": 4.0,
           "interceptions": 2.0,
           "fumbleRecoveries": 0.0,
@@ -213,15 +213,15 @@
         "position": "RB",
         "name": "Jonathan Taylor",
         "nflTeam": "IND",
-        "points": 7.0,
-        "gameStatus": "live",
+        "points": 7.1,
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 15.0,
+          "rushingYards": 16.0,
           "rushingTouchdowns": 0.0,
           "receptions": 5.0,
           "receivingYards": 30.0,
@@ -234,7 +234,7 @@
         "position": "RB",
         "name": "Bhayshul Tuten",
         "nflTeam": "JAX",
-        "points": 11.4,
+        "points": 12.5,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -242,7 +242,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 50.0,
+          "rushingYards": 61.0,
           "rushingTouchdowns": 1.0,
           "receptions": 1.0,
           "receivingYards": -1.0,
@@ -277,7 +277,7 @@
         "name": "Carnell Tate",
         "nflTeam": "TEN",
         "points": 3.6,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -298,7 +298,7 @@
         "name": "Tyler Warren",
         "nflTeam": "IND",
         "points": 8.5,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -319,7 +319,7 @@
         "name": "Tony Pollard",
         "nflTeam": "TEN",
         "points": 16.8,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
