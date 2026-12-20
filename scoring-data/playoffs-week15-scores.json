@@ -1,8 +1,8 @@
 {
   "week": 15,
   "round": "semifinals",
-  "status": "live",
-  "lastUpdated": "2026-12-20T15:20:22-06:00",
+  "status": "pre-game",
+  "lastUpdated": "2026-12-20T15:25:21-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -108,7 +108,7 @@
         "name": "Chris Olave",
         "nflTeam": "NO",
         "points": 17.9,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -171,7 +171,7 @@
         "name": "Tampa Bay Buccaneers DEF",
         "nflTeam": "TB",
         "points": 7.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 32,
