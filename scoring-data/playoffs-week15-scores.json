@@ -2,7 +2,7 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-19T21:05:21-06:00",
+  "lastUpdated": "2026-12-19T21:10:23-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -14,7 +14,7 @@
       "leftOwner": "Juan",
       "rightOwner": "JetLiX",
       "leftTotal": 17.9,
-      "rightTotal": 25.24
+      "rightTotal": 24.94
     }
   },
   "players": {
@@ -404,7 +404,7 @@
         "position": "RB",
         "name": "D'Andre Swift",
         "nflTeam": "CHI",
-        "points": 6.7,
+        "points": 6.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -412,7 +412,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 22.0,
+          "rushingYards": 19.0,
           "rushingTouchdowns": 0.0,
           "receptions": 3.0,
           "receivingYards": 30.0,
