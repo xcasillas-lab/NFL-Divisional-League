@@ -2,7 +2,7 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T16:20:20-06:00",
+  "lastUpdated": "2026-12-20T16:25:22-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -13,7 +13,7 @@
     "2": {
       "leftOwner": "Juan",
       "rightOwner": "JetLiX",
-      "leftTotal": 64.04,
+      "leftTotal": 64.58,
       "rightTotal": 52.94
     }
   },
@@ -361,12 +361,12 @@
         "position": "QB",
         "name": "Dak Prescott",
         "nflTeam": "DAL",
-        "points": 9.44,
+        "points": 9.68,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 81.0,
+          "passingYards": 87.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 2.0,
@@ -382,7 +382,7 @@
         "position": "RB",
         "name": "Javonte Williams",
         "nflTeam": "DAL",
-        "points": 2.2,
+        "points": 2.5,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -390,7 +390,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 12.0,
+          "rushingYards": 15.0,
           "rushingTouchdowns": 0.0,
           "receptions": 1.0,
           "receivingYards": 5.0,
