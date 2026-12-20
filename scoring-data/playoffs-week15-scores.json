@@ -2,12 +2,12 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T14:55:23-06:00",
+  "lastUpdated": "2026-12-20T15:00:29-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "Kendall",
-      "leftTotal": 136.2,
+      "leftTotal": 137.2,
       "rightTotal": 66.88
     },
     "2": {
@@ -170,13 +170,13 @@
         "position": "DEF",
         "name": "Tampa Bay Buccaneers DEF",
         "nflTeam": "TB",
-        "points": 7.0,
+        "points": 8.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 25,
           "pointsAllowedFantasy": 0.0,
-          "sacks": 3.0,
+          "sacks": 4.0,
           "interceptions": 2.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
