@@ -2,7 +2,7 @@
   "week": 15,
   "round": "semifinals",
   "status": "pre-game",
-  "lastUpdated": "2026-12-19T22:35:42-06:00",
+  "lastUpdated": "2026-12-19T22:40:22-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -14,7 +14,7 @@
       "leftOwner": "Juan",
       "rightOwner": "JetLiX",
       "leftTotal": 17.9,
-      "rightTotal": 46.78
+      "rightTotal": 46.54
     }
   },
   "players": {
@@ -362,12 +362,12 @@
         "position": "QB",
         "name": "Caleb Williams",
         "nflTeam": "CHI",
-        "points": 32.28,
+        "points": 32.04,
         "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 397.0,
+          "passingYards": 391.0,
           "passingTouchdowns": 1.0,
           "interceptions": 0.0,
           "rushingYards": 48.0,
