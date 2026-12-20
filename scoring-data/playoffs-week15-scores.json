@@ -2,7 +2,7 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T17:35:23-06:00",
+  "lastUpdated": "2026-12-20T17:40:29-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -13,7 +13,7 @@
     "2": {
       "leftOwner": "Juan",
       "rightOwner": "JetLiX",
-      "leftTotal": 75.24,
+      "leftTotal": 75.72,
       "rightTotal": 52.94
     }
   },
@@ -361,12 +361,12 @@
         "position": "QB",
         "name": "Dak Prescott",
         "nflTeam": "DAL",
-        "points": 16.04,
+        "points": 16.52,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
-          "passingYards": 111.0,
+          "passingYards": 123.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
           "rushingYards": 16.0,
