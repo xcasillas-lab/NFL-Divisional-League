@@ -2,13 +2,13 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T13:25:22-06:00",
+  "lastUpdated": "2026-12-20T13:30:29-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "Kendall",
       "leftTotal": 79.72,
-      "rightTotal": 26.0
+      "rightTotal": 26.1
     },
     "2": {
       "leftOwner": "Juan",
@@ -234,7 +234,7 @@
         "position": "RB",
         "name": "Bhayshul Tuten",
         "nflTeam": "JAX",
-        "points": 3.3,
+        "points": 3.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -242,7 +242,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 33.0,
+          "rushingYards": 34.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
