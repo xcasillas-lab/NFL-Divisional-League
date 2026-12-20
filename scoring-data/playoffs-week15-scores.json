@@ -2,7 +2,7 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T17:20:24-06:00",
+  "lastUpdated": "2026-12-20T17:25:21-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -13,7 +13,7 @@
     "2": {
       "leftOwner": "Juan",
       "rightOwner": "JetLiX",
-      "leftTotal": 74.34,
+      "leftTotal": 75.24,
       "rightTotal": 52.94
     }
   },
@@ -382,7 +382,7 @@
         "position": "RB",
         "name": "Javonte Williams",
         "nflTeam": "DAL",
-        "points": 5.9,
+        "points": 6.8,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -390,7 +390,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 36.0,
+          "rushingYards": 45.0,
           "rushingTouchdowns": 0.0,
           "receptions": 2.0,
           "receivingYards": 13.0,
