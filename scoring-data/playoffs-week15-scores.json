@@ -1,8 +1,8 @@
 {
   "week": 15,
   "round": "semifinals",
-  "status": "live",
-  "lastUpdated": "2026-12-19T18:55:21-06:00",
+  "status": "pre-game",
+  "lastUpdated": "2026-12-19T19:00:28-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -278,7 +278,7 @@
         "name": "DeVonta Smith",
         "nflTeam": "PHI",
         "points": 17.9,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
