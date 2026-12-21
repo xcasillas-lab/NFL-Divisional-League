@@ -2,7 +2,7 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T21:15:23-06:00",
+  "lastUpdated": "2026-12-20T21:20:25-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -14,7 +14,7 @@
       "leftOwner": "Juan",
       "rightOwner": "JetLiX",
       "leftTotal": 90.64,
-      "rightTotal": 94.64
+      "rightTotal": 95.14
     }
   },
   "players": {
@@ -635,7 +635,7 @@
         "position": "TE",
         "name": "Sam LaPorta",
         "nflTeam": "DET",
-        "points": 2.8,
+        "points": 3.3,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -645,7 +645,7 @@
           "interceptions": 0.0,
           "rushingYards": 0.0,
           "rushingTouchdowns": 0.0,
-          "receptions": 3.0,
+          "receptions": 4.0,
           "receivingYards": 13.0,
           "receivingTouchdowns": 0.0,
           "fumblesLost": 0.0,
