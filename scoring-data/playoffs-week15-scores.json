@@ -1,8 +1,8 @@
 {
   "week": 15,
   "round": "semifinals",
-  "status": "live",
-  "lastUpdated": "2026-12-20T18:15:41-06:00",
+  "status": "pre-game",
+  "lastUpdated": "2026-12-20T18:20:25-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -362,7 +362,7 @@
         "name": "Dak Prescott",
         "nflTeam": "DAL",
         "points": 28.04,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -383,7 +383,7 @@
         "name": "Javonte Williams",
         "nflTeam": "DAL",
         "points": 8.8,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -425,7 +425,7 @@
         "name": "CeeDee Lamb",
         "nflTeam": "DAL",
         "points": 3.1,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
