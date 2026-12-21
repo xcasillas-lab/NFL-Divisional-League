@@ -1,8 +1,8 @@
 {
   "week": 15,
   "round": "semifinals",
-  "status": "live",
-  "lastUpdated": "2026-12-20T22:15:45-06:00",
+  "status": "final",
+  "lastUpdated": "2026-12-20T22:20:28-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -552,7 +552,7 @@
         "name": "Jahmyr Gibbs",
         "nflTeam": "DET",
         "points": 28.7,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -594,7 +594,7 @@
         "name": "Justin Jefferson",
         "nflTeam": "MIN",
         "points": 15.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -615,7 +615,7 @@
         "name": "Amon-Ra St. Brown",
         "nflTeam": "DET",
         "points": 4.9,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -636,7 +636,7 @@
         "name": "Sam LaPorta",
         "nflTeam": "DET",
         "points": 3.8,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -678,7 +678,7 @@
         "name": "Minnesota Vikings DEF",
         "nflTeam": "MIN",
         "points": 5.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 27,
