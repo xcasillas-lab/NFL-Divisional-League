@@ -2,7 +2,7 @@
   "week": 15,
   "round": "semifinals",
   "status": "live",
-  "lastUpdated": "2026-12-20T21:35:21-06:00",
+  "lastUpdated": "2026-12-20T21:40:26-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -14,7 +14,7 @@
       "leftOwner": "Juan",
       "rightOwner": "JetLiX",
       "leftTotal": 90.64,
-      "rightTotal": 104.34
+      "rightTotal": 105.34
     }
   },
   "players": {
@@ -677,14 +677,14 @@
         "position": "DEF",
         "name": "Minnesota Vikings DEF",
         "nflTeam": "MIN",
-        "points": 2.0,
+        "points": 3.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
-          "pointsAllowed": 17,
-          "pointsAllowedFantasy": 1.0,
+          "pointsAllowed": 24,
+          "pointsAllowedFantasy": 0.0,
           "sacks": 1.0,
-          "interceptions": 0.0,
+          "interceptions": 1.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
           "blockedKicks": 0.0,
