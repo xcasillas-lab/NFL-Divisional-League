@@ -1197,9 +1197,12 @@ function dfflMarkSeasonFinal(week,scoreData){
 async function dfflOpenAutoFinal(week,matchupId){
   const data=window.DFFL_AUTO_WEEK_DATA[week]||{},scores=data.scores||await dfflAutoFetchJson(dfflAutoJsonUrl(week,"scores")),rosters=data.rosters||await dfflAutoFetchJson(dfflAutoJsonUrl(week,"rosters")),pair=(DFFL_AUTOMATION_SCHEDULE[week]||[])[matchupId-1];
   if(!scores||!rosters||!pair)return;
+  dfflRenderArchivedFinal(week,matchupId,scores,rosters,pair,dfflRecordsAfterWeek(week));
+}
+function dfflRenderArchivedFinal(week,matchupId,scores,rosters,pair,records){
   const source=document.getElementById("matchup-detail-"+matchupId);if(!source)return;
-  const panel=source.cloneNode(true);panel.removeAttribute("id");panel.dataset.dfflWeek=String(week);panel.classList.add("active");
-  const records=dfflRecordsAfterWeek(week),leftOwner=pair[0],rightOwner=pair[1],li=DFFL_OWNER_DIVISION[leftOwner],ri=DFFL_OWNER_DIVISION[rightOwner],totals=dfflAutoFindScore(scores,leftOwner,rightOwner),lr=(rosters.rosters&&rosters.rosters[leftOwner])||{players:[]},rr=(rosters.rosters&&rosters.rosters[rightOwner])||{players:[]},ls=(scores.players&&scores.players[leftOwner])||[],rs=(scores.players&&scores.players[rightOwner])||[];
+  const panel=source.cloneNode(true);panel.removeAttribute("id");panel.style.removeProperty("display");panel.dataset.dfflWeek=String(week);panel.classList.add("active");
+  const leftOwner=pair[0],rightOwner=pair[1],li=DFFL_OWNER_DIVISION[leftOwner],ri=DFFL_OWNER_DIVISION[rightOwner],totals=dfflAutoFindScore(scores,leftOwner,rightOwner),lr=(rosters.rosters&&rosters.rosters[leftOwner])||{players:[]},rr=(rosters.rosters&&rosters.rosters[rightOwner])||{players:[]},ls=(scores.players&&scores.players[leftOwner])||[],rs=(scores.players&&scores.players[rightOwner])||[];
   const hide=panel.querySelector(".matchup-detail-hide");if(hide){hide.setAttribute("onclick","closeWeek1Final()");hide.textContent="HIDE DETAILS ⌃";}
   const kicker=panel.querySelector(".matchup-detail-kicker");if(kicker)kicker.textContent="Week "+week+" • Matchup "+matchupId+" Final";
   const title=panel.querySelector(".matchup-detail-top strong");if(title)title.textContent=li.division.toUpperCase()+" VS "+ri.division.toUpperCase();
@@ -1371,11 +1374,44 @@ function dfflSetPlayoffCardVisibility(count){
   }
 }
 
-function dfflPlayoffRecords(week){
+async function dfflOpenPlayoffFinal(week,id){
+  const weeks=[12,15].filter(w=>w<=week);
+  const [rosters,...results]=await Promise.all([
+    dfflAutoFetchJson(dfflPlayoffJsonUrl(week,"rosters")),
+    ...weeks.map(w=>dfflAutoFetchJson(dfflPlayoffJsonUrl(w,"scores")))
+  ]);
+  const scores=results[results.length-1];
+  const pair=dfflExplicitPlayoffSchedule(scores)[id-1];
+  if(!pair||!results.every(dfflAutoIsFinal)||!pair.every(owner=>rosters?.rosters?.[owner]?.players?.length && scores.players?.[owner]?.length)){
+    alert("Week "+week+" box score could not load. Please try again.");
+    return;
+  }
+  const archive=Object.fromEntries(weeks.map((w,i)=>[w,{scores:results[i]}]));
+  dfflRenderArchivedFinal(week,id,scores,rosters,pair,dfflPlayoffRecords(week,archive));
+}
+for(const week of [12,15]){
+  const row=document.getElementById("season-week-"+week+"-playoffs");
+  row.querySelectorAll(".compact-matchup").forEach((box,i)=>{
+    box.setAttribute("role","button");
+    box.tabIndex=0;
+    box.style.cursor="pointer";
+    box.setAttribute("aria-label","Week "+week+" box score: "+Array.from(box.querySelectorAll("b"),b=>b.textContent).join(" vs "));
+    box.onclick=event=>{
+      event.preventDefault();
+      event.stopPropagation();
+      dfflOpenPlayoffFinal(week,i+1);
+    };
+    box.onkeydown=event=>{
+      if(event.key==="Enter"||event.key===" "){event.preventDefault();box.click();}
+    };
+  });
+}
+
+function dfflPlayoffRecords(week,historyData=window.DFFL_PLAYOFF_WEEK_DATA){
   const records=JSON.parse(JSON.stringify(DFFL_FINAL_RECORDS));
   for(const round of [12,15,16]){
     if(round>week)break;
-    const scores=window.DFFL_PLAYOFF_WEEK_DATA[round]?.scores;
+    const scores=historyData[round]?.scores;
     if(!dfflAutoIsFinal(scores))continue;
     for(const game of Object.values(scores.matchups||{})){
       const {leftOwner,rightOwner,leftTotal,rightTotal}=game;
