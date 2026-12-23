@@ -609,7 +609,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
         <h3>Advanced Players Report</h3>
         <p>Choose none, one, several, or all filters. Rankings update instantly.</p>
       </div>
-      <div class="adv-report-badge" id="advStatsThrough">Stats through Week 4</div>
+      <div class="adv-report-badge" id="advStatsThrough">Loading player stats…</div>
     </div>
 
     <div class="adv-filter-grid">
@@ -631,7 +631,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
       </details>
 
       <details class="adv-filter-box">
-        <summary>Weeks <span class="adv-filter-count" id="weekCount">4 selected</span></summary>
+        <summary>Weeks <span class="adv-filter-count" id="weekCount">0 selected</span></summary>
         <div class="adv-filter-actions">
           <button type="button" data-filter-action="all" data-filter-group="week">Select All</button>
           <button type="button" data-filter-action="none" data-filter-group="week">Clear All</button>
@@ -657,7 +657,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
         </select>
       </label>
       <label>Minimum Games Played
-        <input id="advMinGames" type="number" min="0" max="10" step="1" value="3" inputmode="numeric"/>
+        <input id="advMinGames" type="number" min="0" max="18" step="1" value="3" inputmode="numeric"/>
       </label>
     </div>
 
@@ -1393,7 +1393,8 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
     return;
   }
 
-  const MAX_WEEK=Math.max(1,Math.min(10,Number(PLAYER_STATS.statsThroughWeek || 1)));
+  const MAX_WEEK=18; // NFL regular season: keep all weeks selectable
+  const STATS_THROUGH_WEEK=Math.max(0,Math.min(MAX_WEEK,Number(PLAYER_STATS.statsThroughWeek || 0)));
   const WEEKS=Array.from({length:MAX_WEEK},(_,i)=>String(i+1));
 
   toggle.addEventListener("click",()=>{
@@ -1426,7 +1427,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
 
       const input=document.createElement("input");
       input.type="checkbox";
-      input.checked=true;
+      input.checked=group!=="week" || Number(value)<=STATS_THROUGH_WEEK;
       input.value=value;
       input.dataset.group=group;
       input.addEventListener("change",render);
@@ -1473,7 +1474,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
     let v=parseInt(minGamesInput.value,10);
     if(Number.isNaN(v)) v=0;
     if(v<0) v=0;
-    if(v>10) v=10;
+    if(v>MAX_WEEK) v=MAX_WEEK;
     minGamesInput.value=String(v);
     render();
   });
@@ -1535,7 +1536,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
 
     let minGames=parseInt(document.getElementById("advMinGames").value,10);
     if(Number.isNaN(minGames)) minGames=0;
-    minGames=Math.max(0,Math.min(10,minGames));
+    minGames=Math.max(0,Math.min(MAX_WEEK,minGames));
 
     let rows=(PLAYER_STATS.players||[])
       .filter(p=>positions.includes(p.position))
@@ -1670,7 +1671,7 @@ input,select{width:100%;padding:8px;border-radius:8px;border:1px solid var(--bor
     });
   }
 
-  setReportStatus("Stats through Week "+MAX_WEEK);
+  setReportStatus("Stats through Week "+STATS_THROUGH_WEEK);
   render();
 })();
 </script>
