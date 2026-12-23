@@ -1371,13 +1371,29 @@ function dfflSetPlayoffCardVisibility(count){
   }
 }
 
+function dfflPlayoffRecords(week){
+  const records=JSON.parse(JSON.stringify(DFFL_FINAL_RECORDS));
+  for(const round of [12,15,16]){
+    if(round>week)break;
+    const scores=window.DFFL_PLAYOFF_WEEK_DATA[round]?.scores;
+    if(!dfflAutoIsFinal(scores))continue;
+    for(const game of Object.values(scores.matchups||{})){
+      const {leftOwner,rightOwner,leftTotal,rightTotal}=game;
+      if(!records[leftOwner]||!records[rightOwner]||!Number.isFinite(leftTotal)||!Number.isFinite(rightTotal)||leftTotal===rightTotal)continue;
+      records[leftOwner][leftTotal>rightTotal?"w":"l"]++;
+      records[rightOwner][rightTotal>leftTotal?"w":"l"]++;
+    }
+  }
+  return records;
+}
+
 function dfflUpdatePlayoffMatchup(matchupId,leftOwner,rightOwner,rosterData,scoreData,week){
   const card=document.getElementById("featured-matchup-"+matchupId);
   const panel=document.getElementById("matchup-detail-"+matchupId);
   if(!card||!panel||!leftOwner||!rightOwner)return;
 
   /* Reuse the proven regular-season renderer. */
-  dfflUpdateCurrentMatchup(String(matchupId),leftOwner,rightOwner,rosterData,scoreData,DFFL_FINAL_RECORDS);
+  dfflUpdateCurrentMatchup(String(matchupId),leftOwner,rightOwner,rosterData,scoreData,dfflPlayoffRecords(week));
   panel.dataset.dfflWeek=String(week);
   card.dataset.dfflWeek=String(week);
 
