@@ -2,13 +2,13 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-25T15:05:21-06:00",
+  "lastUpdated": "2026-12-25T15:10:21-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
       "leftTotal": 0.0,
-      "rightTotal": 36.66
+      "rightTotal": 36.56
     }
   },
   "players": {
@@ -186,7 +186,7 @@
         "position": "QB",
         "name": "Caleb Williams",
         "nflTeam": "CHI",
-        "points": 7.6,
+        "points": 7.5,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -194,7 +194,7 @@
           "passingYards": 120.0,
           "passingTouchdowns": 1.0,
           "interceptions": 0.0,
-          "rushingYards": 8.0,
+          "rushingYards": 7.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
