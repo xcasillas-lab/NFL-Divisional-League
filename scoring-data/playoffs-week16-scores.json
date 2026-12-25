@@ -2,13 +2,13 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-25T14:50:27-06:00",
+  "lastUpdated": "2026-12-25T14:55:22-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
       "leftTotal": 0.0,
-      "rightTotal": 33.36
+      "rightTotal": 33.76
     }
   },
   "players": {
@@ -228,7 +228,7 @@
         "position": "RB",
         "name": "D'Andre Swift",
         "nflTeam": "CHI",
-        "points": 20.6,
+        "points": 21.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -236,7 +236,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 59.0,
+          "rushingYards": 63.0,
           "rushingTouchdowns": 2.0,
           "receptions": 2.0,
           "receivingYards": 17.0,
