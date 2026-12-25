@@ -1732,6 +1732,10 @@ function getDFFLEffectivePlayerPool(division,team,position){
   const positionsToUse = position==="FLEX" ? ["RB","WR","TE"] : [position];
   let players=positionsToUse.flatMap(p=>roster[p]||[]);
   const selectedWeek=getWeekNumber();
+  // Week 16: the embedded roster and cached team lists can omit Jacobs.
+  if(Number(selectedWeek)===16 && team==="Green Bay Packers" && positionsToUse.includes("RB")){
+    players.push("Josh Jacobs");
+  }
   for(const transfer of dfflProtectedTransfers){
     if(!positionsToUse.includes(transfer.position)) continue;
     const effectiveTeam=selectedWeek>=transfer.fromWeek ? transfer.newTeam : transfer.oldTeam;
