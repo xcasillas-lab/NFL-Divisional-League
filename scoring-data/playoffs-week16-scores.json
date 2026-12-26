@@ -2,7 +2,7 @@
   "week": 16,
   "round": "championship",
   "status": "pre-game",
-  "lastUpdated": "2026-12-26T10:45:21-06:00",
+  "lastUpdated": "2026-12-26T10:55:19-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -57,7 +57,7 @@
       },
       {
         "position": "RB",
-        "name": "Bijan Robinson",
+        "name": "Brian Robinson",
         "nflTeam": "ATL",
         "points": 0.0,
         "gameStatus": "pre-game",
@@ -78,8 +78,8 @@
       },
       {
         "position": "WR",
-        "name": "Drake London",
-        "nflTeam": "ATL",
+        "name": "Tetairoa McMillan",
+        "nflTeam": "CAR",
         "points": 0.0,
         "gameStatus": "pre-game",
         "foundInFeed": false,
@@ -141,8 +141,8 @@
       },
       {
         "position": "FLEX",
-        "name": "Tetairoa McMillan",
-        "nflTeam": "CAR",
+        "name": "Sean Tucker",
+        "nflTeam": "TB",
         "points": 0.0,
         "gameStatus": "pre-game",
         "foundInFeed": false,
