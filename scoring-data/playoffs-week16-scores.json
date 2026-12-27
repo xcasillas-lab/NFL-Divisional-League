@@ -2,12 +2,12 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-27T12:40:23-06:00",
+  "lastUpdated": "2026-12-27T12:45:25-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
-      "leftTotal": 11.72,
+      "leftTotal": 12.12,
       "rightTotal": 51.76
     }
   },
@@ -59,7 +59,7 @@
         "position": "RB",
         "name": "Brian Robinson",
         "nflTeam": "ATL",
-        "points": 2.0,
+        "points": 2.4,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -67,7 +67,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 20.0,
+          "rushingYards": 24.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
