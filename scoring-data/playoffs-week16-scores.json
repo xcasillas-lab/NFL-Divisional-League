@@ -1,13 +1,13 @@
 {
   "week": 16,
   "round": "championship",
-  "status": "live",
-  "lastUpdated": "2026-12-27T15:10:36-06:00",
+  "status": "pre-game",
+  "lastUpdated": "2026-12-27T15:15:25-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
-      "leftTotal": 101.88,
+      "leftTotal": 101.78,
       "rightTotal": 51.76
     }
   },
@@ -17,15 +17,15 @@
         "position": "QB",
         "name": "Bryce Young",
         "nflTeam": "CAR",
-        "points": 13.38,
-        "gameStatus": "live",
+        "points": 13.28,
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
           "passingYards": 172.0,
           "passingTouchdowns": 1.0,
           "interceptions": 0.0,
-          "rushingYards": 25.0,
+          "rushingYards": 24.0,
           "rushingTouchdowns": 0.0,
           "receptions": 0.0,
           "receivingYards": 0.0,
@@ -39,7 +39,7 @@
         "name": "Chuba Hubbard",
         "nflTeam": "CAR",
         "points": 16.7,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -81,7 +81,7 @@
         "name": "Tetairoa McMillan",
         "nflTeam": "CAR",
         "points": 16.7,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
