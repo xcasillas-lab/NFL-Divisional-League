@@ -2,12 +2,12 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-27T13:10:24-06:00",
+  "lastUpdated": "2026-12-27T13:15:24-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
-      "leftTotal": 31.2,
+      "leftTotal": 40.6,
       "rightTotal": 51.76
     }
   },
@@ -143,7 +143,7 @@
         "position": "FLEX",
         "name": "Sean Tucker",
         "nflTeam": "TB",
-        "points": 5.1,
+        "points": 14.5,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -151,8 +151,8 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 39.0,
-          "rushingTouchdowns": 0.0,
+          "rushingYards": 73.0,
+          "rushingTouchdowns": 1.0,
           "receptions": 2.0,
           "receivingYards": 2.0,
           "receivingTouchdowns": 0.0,
