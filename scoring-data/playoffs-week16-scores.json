@@ -2,12 +2,12 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-27T13:25:20-06:00",
+  "lastUpdated": "2026-12-27T13:30:26-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
-      "leftTotal": 42.5,
+      "leftTotal": 43.1,
       "rightTotal": 51.76
     }
   },
@@ -38,7 +38,7 @@
         "position": "RB",
         "name": "Chuba Hubbard",
         "nflTeam": "CAR",
-        "points": 7.3,
+        "points": 7.9,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -46,7 +46,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 25.0,
+          "rushingYards": 31.0,
           "rushingTouchdowns": 1.0,
           "receptions": 1.0,
           "receivingYards": 3.0,
