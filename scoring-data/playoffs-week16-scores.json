@@ -2,12 +2,12 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-27T15:05:25-06:00",
+  "lastUpdated": "2026-12-27T15:10:36-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
-      "leftTotal": 101.18,
+      "leftTotal": 101.88,
       "rightTotal": 51.76
     }
   },
@@ -38,7 +38,7 @@
         "position": "RB",
         "name": "Chuba Hubbard",
         "nflTeam": "CAR",
-        "points": 16.0,
+        "points": 16.7,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -46,7 +46,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 117.0,
+          "rushingYards": 124.0,
           "rushingTouchdowns": 1.0,
           "receptions": 2.0,
           "receivingYards": 13.0,
@@ -60,7 +60,7 @@
         "name": "Brian Robinson",
         "nflTeam": "ATL",
         "points": 4.2,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -102,7 +102,7 @@
         "name": "Chris Olave",
         "nflTeam": "NO",
         "points": 15.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -123,7 +123,7 @@
         "name": "Kyle Pitts",
         "nflTeam": "ATL",
         "points": 5.1,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -144,7 +144,7 @@
         "name": "Sean Tucker",
         "nflTeam": "TB",
         "points": 20.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -165,7 +165,7 @@
         "name": "Tampa Bay Buccaneers DEF",
         "nflTeam": "TB",
         "points": 10.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 9,
