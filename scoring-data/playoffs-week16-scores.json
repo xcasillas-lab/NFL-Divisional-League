@@ -1,8 +1,8 @@
 {
   "week": 16,
   "round": "championship",
-  "status": "live",
-  "lastUpdated": "2026-12-26T22:00:31-06:00",
+  "status": "pre-game",
+  "lastUpdated": "2026-12-26T22:05:21-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -250,7 +250,7 @@
         "name": "Justin Jefferson",
         "nflTeam": "MIN",
         "points": 8.9,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -292,7 +292,7 @@
         "name": "T.J. Hockenson",
         "nflTeam": "MIN",
         "points": 6.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
