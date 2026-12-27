@@ -2,12 +2,12 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-27T13:00:30-06:00",
+  "lastUpdated": "2026-12-27T13:05:21-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
-      "leftTotal": 27.88,
+      "leftTotal": 29.38,
       "rightTotal": 51.76
     }
   },
@@ -143,7 +143,7 @@
         "position": "FLEX",
         "name": "Sean Tucker",
         "nflTeam": "TB",
-        "points": 3.2,
+        "points": 3.7,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -151,7 +151,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 20.0,
+          "rushingYards": 25.0,
           "rushingTouchdowns": 0.0,
           "receptions": 2.0,
           "receivingYards": 2.0,
@@ -164,13 +164,13 @@
         "position": "DEF",
         "name": "Tampa Bay Buccaneers DEF",
         "nflTeam": "TB",
-        "points": 7.0,
+        "points": 8.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 3,
           "pointsAllowedFantasy": 7.0,
-          "sacks": 0.0,
+          "sacks": 1.0,
           "interceptions": 0.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
