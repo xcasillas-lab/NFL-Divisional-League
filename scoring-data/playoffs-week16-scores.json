@@ -2,7 +2,7 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-27T13:20:25-06:00",
+  "lastUpdated": "2026-12-27T13:25:20-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -168,7 +168,7 @@
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
-          "pointsAllowed": 3,
+          "pointsAllowed": 6,
           "pointsAllowedFantasy": 7.0,
           "sacks": 1.0,
           "interceptions": 0.0,
