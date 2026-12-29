@@ -2,13 +2,13 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-28T22:10:25-06:00",
+  "lastUpdated": "2026-12-28T22:20:26-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
       "leftTotal": 101.78,
-      "rightTotal": 92.06
+      "rightTotal": 93.06
     }
   },
   "players": {
@@ -333,13 +333,13 @@
         "position": "DEF",
         "name": "Detroit Lions DEF",
         "nflTeam": "DET",
-        "points": 5.0,
+        "points": 6.0,
         "gameStatus": "live",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 10,
           "pointsAllowedFantasy": 4.0,
-          "sacks": 1.0,
+          "sacks": 2.0,
           "interceptions": 0.0,
           "fumbleRecoveries": 0.0,
           "safeties": 0.0,
