@@ -2,13 +2,13 @@
   "week": 16,
   "round": "championship",
   "status": "live",
-  "lastUpdated": "2026-12-28T20:20:22-06:00",
+  "lastUpdated": "2026-12-28T20:25:42-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
       "rightOwner": "JetLiX",
       "leftTotal": 101.78,
-      "rightTotal": 77.16
+      "rightTotal": 77.46
     }
   },
   "players": {
@@ -207,7 +207,7 @@
         "position": "RB",
         "name": "Jahmyr Gibbs",
         "nflTeam": "DET",
-        "points": 10.4,
+        "points": 10.7,
         "gameStatus": "live",
         "foundInFeed": true,
         "matchMethod": "exact",
@@ -215,7 +215,7 @@
           "passingYards": 0.0,
           "passingTouchdowns": 0.0,
           "interceptions": 0.0,
-          "rushingYards": 27.0,
+          "rushingYards": 30.0,
           "rushingTouchdowns": 0.0,
           "receptions": 3.0,
           "receivingYards": 2.0,
