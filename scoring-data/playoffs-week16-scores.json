@@ -1,8 +1,8 @@
 {
   "week": 16,
   "round": "championship",
-  "status": "live",
-  "lastUpdated": "2026-12-28T22:20:26-06:00",
+  "status": "final",
+  "lastUpdated": "2026-12-28T22:25:20-06:00",
   "matchups": {
     "1": {
       "leftOwner": "Xavier",
@@ -208,7 +208,7 @@
         "name": "Jahmyr Gibbs",
         "nflTeam": "DET",
         "points": 22.4,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -271,7 +271,7 @@
         "name": "Amon-Ra St. Brown",
         "nflTeam": "DET",
         "points": 12.9,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "matchMethod": "exact",
         "raw": {
@@ -334,7 +334,7 @@
         "name": "Detroit Lions DEF",
         "nflTeam": "DET",
         "points": 6.0,
-        "gameStatus": "live",
+        "gameStatus": "final",
         "foundInFeed": true,
         "raw": {
           "pointsAllowed": 10,
